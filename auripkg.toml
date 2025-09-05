@@ -1,0 +1,7 @@
+name = "auric"
+version = "0.1.0"
+authors = ["You <you@example.com>"]
+description = "Auric language runtime (C++ scaffold)"
+
+[dependencies]
+# later: specify external packages

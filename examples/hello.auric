@@ -1,0 +1,6 @@
+// example program
+let greet = fn(name) {
+  print("Hello, " + name + "!");
+};
+
+greet("world");
